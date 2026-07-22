@@ -9,14 +9,16 @@
 - [Start Lights](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Start-Lights)
 - [Assist Penalties](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Assist-Penalties)
 - [Rubberband](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Rubberband)
+- [Penalty Zone Super Beta](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Penalty-Zone-(SUPER%E2%80%90BETA))
 
 ### Neat Utilities
 - [ACSR Tags](https://github.com/tetematete/OSRLUASNIPPETS/wiki/ACSR-Tags)
 - [Holdbrakes](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Holdbrakes)
 - [Tyre Blankies](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Tyre-Blankies)
 - [Evil AGA](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Evil-Advanced-Gamepad-Assist)
+- [Make My BOP](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Make-My-BOP)
 
 ### Specialized/Misc
 - [Attack Mode](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Attack-Mode)
-
+- [Rallycross](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Rallycross)
 ## Other
