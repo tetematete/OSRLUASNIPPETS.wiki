@@ -1,0 +1,1 @@
+[Ko-fi](https://ko-fi.com/offsentreracing) [Off Sentre Racing Discord](https://discord.gg/nzbUgzRhk9)
