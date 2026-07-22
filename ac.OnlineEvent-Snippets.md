@@ -26,7 +26,7 @@ bcast = ac.OnlineEvent({
     if message.req then
         castStatus({--[[Your onlinevent layout]]})
     else
-
+        --Whatever your online event would normally do
     end
 end)
 
