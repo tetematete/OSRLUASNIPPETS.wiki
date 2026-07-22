@@ -22,3 +22,6 @@
 - [Attack Mode](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Attack-Mode)
 - [Rallycross](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Rallycross)
 ## Other
+### Snippets
+- [Online Event](https://github.com/tetematete/OSRLUASNIPPETS/wiki/ac.OnlineEvent-Snippets)
+- [Interactable Online Window](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Interactable-Widget-For-Online-Scripts)
