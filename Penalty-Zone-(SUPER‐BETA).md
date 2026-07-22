@@ -1,6 +1,6 @@
 # Penalty Zone
 
-## [!!! Demo Video](https://youtu.be/yYcM96a1zKI)
+https://youtu.be/yYcM96a1zKI
 
 - Adds a custom cut system
 - Allows to define custom cut areas with harsher penalties
