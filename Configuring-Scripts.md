@@ -15,4 +15,5 @@ and enable admin options from there:
 
 <img width="500" height="122" alt="image" src="https://github.com/user-attachments/assets/f3a1c8cb-dcc1-4b2c-8705-be10ae296fdb" />
 
-# Some scripts have code to paste back into the extra options, or can be configured from the extra options on startup. For changes to the extra options config to apply, the server config must be saved, and the server fully stopped and restarted.
+# Extra Options
+Some scripts have code to paste back into the extra options, or can be configured from the extra options on startup. For changes to the extra options config to apply, the server config must be saved, and the server fully stopped and restarted.
