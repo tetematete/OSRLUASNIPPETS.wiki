@@ -10,3 +10,7 @@ Extra Options Can be found here using CM server:
 Or here using ACSM: (Make sure "Enable Extra Custom Shaders Patch Options" is enabled in server options!)
 
 <img width="725" alt="image" src="https://github.com/user-attachments/assets/8c85d7c8-5fdb-40a2-8d3f-6a386751bb1f" />
+
+All the Server Script links are formatted as github raw links to the files contained here: [Server Scripts](https://github.com/tetematete/OSRLUASNIPPETS/tree/main/Server%20Scripts). This is done so that I can update the scripts at any time. I will update these scripts at any time. If you wish to have a static version (and avoid some of the possible issues with github raw links), you are welcome to copy and host the code elsewhere. 
+
+Additionally, there may be a problem with users on CSP versions between (not including) 2.12-preview1 3.0preview-140 using the "new menu". These versions have a bug with `ac.onOnlineWelcome`, which these scripts make heavy use of to parse configs.
