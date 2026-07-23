@@ -4,6 +4,7 @@ Adds a whole new start light system to AC!
 Trigger a start light sequence from the chat app, it will sync on all clients and apply penalties for jump starts. Posts reaction times in chat on successful starts, and the opposite on jumpstarts. Includes fallback lights texture in case the proper one cant be found.
 
 Great for F1 style starts with a real formation/warm-up lap. Can add randomness to lights out so you cant just time the start.
+(Small note: People can tune into the online event, and make a custom app to time the start if they REALLY want to. There isn't really a way to get around this, other than using manually triggered f1-style starts.)
 ```ini
 [SCRIPT_...]
 SCRIPT = "https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/startLights.lua"
