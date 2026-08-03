@@ -8,5 +8,5 @@ SCRIPT = 'https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads
 REQUIRED = 1
 
 [CSPVERSION]
-VERSION=3465
+VERSION=3465, 3467, ...
 ```
