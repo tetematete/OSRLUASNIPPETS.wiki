@@ -17,6 +17,7 @@
 - [Tyre Blankies](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Tyre-Blankies)
 - [Evil AGA](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Evil-Advanced-Gamepad-Assist)
 - [Make My BOP](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Make-My-BOP)
+- [Force CSP Version](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Force-CSP-Version)
 
 ### Specialized/Misc
 - [Attack Mode](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Attack-Mode)
