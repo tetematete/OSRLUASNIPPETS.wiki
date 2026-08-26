@@ -9,4 +9,5 @@ REQUIRED = 1
 
 [CSPVERSION]
 VERSION=3465, 3467, ... ;comma separated versions to allow
+NEW_MENU_OFF=0 ;Change to 1 to kick people using the new main menu, for fixed setup races.
 ```
