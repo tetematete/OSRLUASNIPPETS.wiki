@@ -30,3 +30,7 @@
 - [bad mat4x4 Transform notes so i dont forget](https://github.com/tetematete/OSRLUASNIPPETS/wiki/mat4x4-Transform-Notes-so-i-dont-forget)
 - [AC Damage/Pit Time Testing](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Damage-Testing)
 - [Cheesy Lua Archive](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Cheesy%E2%80%90Lua-Archive-by-Ereebay)
+## Apps
+- [ModThatClosesAssettoCorsaWhenItOpens](https://www.overtake.gg/downloads/modthatclosesassettocorsawhenitopens.85664/)
+- [Better Pit Menu](https://www.overtake.gg/downloads/better-pit-menu.85666/)
+- [teteDRS](https://www.overtake.gg/downloads/tetedrs.86207/)
