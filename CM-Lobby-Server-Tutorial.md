@@ -22,7 +22,8 @@ It's a great way for server/league admins to compile all their servers in one pl
 - if you don't plan on changing the list, just copy the raw link. To have one that can follow gist updates, use a url in this format:
 `https://gist.githubusercontent.com/[username]/[gist_id]/raw`
 
-- Once you have your link, open CM and head to `Settings > Content Manager > Online > Lobby Servers` and click Add Lobby. 
+- Once you have your link, open CM and head to `Settings > Content Manager > Online > Lobby Servers` and click Add Lobby.
+
     <img  height="100" alt="image" src="https://github.com/user-attachments/assets/76b42ee0-5b0e-496d-9c1c-d02085f00d4c" />
 
 - Give your lobby a name and a description, and you're done! You can select the lobby and click "Share Lobby" to get a shareable uri for people to quickly add your lobby to their CM.
