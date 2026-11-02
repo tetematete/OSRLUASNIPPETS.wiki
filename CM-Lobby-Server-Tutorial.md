@@ -15,6 +15,8 @@ It's a great way for server/league admins to compile all their servers in one pl
   {"ip": "[SERVER2 IP]", "cport":[SERVER2 HTTP PORT], "name": [PLACEHOLDER NAME2]},
 ]
 ```  
+- Whatever you put as the name will show up when the server is offline. If the server is online and CM integrated, the name and other info will be requested through the provided address.
+
 - Once you have that, you need to host it somewhere with a raw link. I used [Github Gist](https://gist.github.com/)
 
 - Create a secret gist with the name `lobby.json`, and add your server info as shown above.
