@@ -1,7 +1,7 @@
 # Tyre Blankies
 Overrides the AC tyre blanket temps. Applies to all cars.
 ```ini
-[SCRIPT_...]
+[SCRIPT_0_BLANKIES]
 SCRIPT = "https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/tyreblankies.lua"
 
 [BLANKIES...] ;adding _... should automatically index sections. Add a new section for each per-car(s) set of temperatures to apply.
