@@ -13,4 +13,5 @@ ACTIVE_ON_LAP=0 ;Activate when leader is on this lap. 0 is active from start.
 ACTIVE_PQR=0,0,1 ;What session types to activate rubberbanding. P/Q untested. 
 ;0,0,1 is disabled in practice, quali; enabled in race
 SEC_PER_UPDATE=0.5 ;Performance is mildly worse than I expected so turn this up if there are issues. 0 runs every frame.
+;BALLAST_AS_PERCENT=1 ;Set 1 to change ballast from KG to %of car mass
 ```
