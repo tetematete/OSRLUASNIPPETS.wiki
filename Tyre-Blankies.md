@@ -11,7 +11,7 @@ TEMP_DEGC=70,70 ; Tyre Temps in Degrees C
 ;TEMP_DEGC=70, 60 ;2 Values is Front and Rear Respectively.
 ;TEMP_DEGC=70,60,20,30 ;4 Values is FL, FR, RL, RR Temps individually.
 
-[ASSISTPEN_...]
+[BLANKIES...]
 ;Omitting car folder acts as "other", applies to all cars not already defined with CAR_FOLDER. If having different penalties is not neccessary, neither is CAR_FOLDER.  
 TEMP_DEGC=70,60,20,30
 ```
