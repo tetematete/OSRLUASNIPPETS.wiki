@@ -56,12 +56,17 @@ PITS_ORDER = F<TR>                   ; Fuel, Tires, Repair
 SURFACES_FX = 0                      ; Enable the SurfacesFX module
 
 ; Available since 0.2.5:
-DISABLE_AUTOBRAKING = 1              ; Enable the physics experiment to disable the autobrake
+DISABLE_AUTOBRAKING = 1, FLAGS              ; Enable the physics experiment to disable the autobrake
+; FLAGS Available from 2.8
+; no clue what the flags are tbh
+
 
 AFK_AUTOKICK = 5, OPTION             ; Time in minutes
                                      ; Available options, pick only one:
                                      ; SPEED: Cars travelling less than 0.4km/h on average
                                      ; INPUT: Monitors car inputs and mouse movements
+;Since 0.2.7:
+SLIPSTREAM_SPEED_FACTOR=0.5 ;session tweak altering slipstream distance (default value is 0.5);
 ```
 
 ### Pit speed limiter settings
@@ -87,6 +92,7 @@ Available since 0.1.77. This option replaces the way position for remote cars on
 ```ini
 [EXTRA_TWEAKS]
 CUSTOM_MOTION = 1, flags        ; flags are optional, separated by a comma
+;Applies By Default on servers requiring > 3266 since 2.6
 ```
 
 Flags:
@@ -102,6 +108,10 @@ Also, available since 0.1.78, enabled custom motion allows to disable colliders 
 JUMP_LIMIT = 0.3                ; Jump threshold in meters, fix is applied if remote car would suddenly
                                 ; move further than that
 JUMP_PAUSE_COLLISIONS_FOR = 5   ; For how long to disable collisions in seconds (default is 5)
+
+; Since 2.7
+RESET_RECONNECTED_LAPTIMES=1  ;forces CSP to clear out lap times of newly connected drivers if their names differ
+RESET_DISCONNECTED_NAMES=1 ;forces CSP to clear out names of disconnected drivers on join
 ```
 
 ### Emergency reset
@@ -129,6 +139,9 @@ CAMBER_TOE_STATE = 1      ; Exchanges toe and camber angles, requires enabled cu
 CUSTOM_UPDATE_FORMAT = …  ; Custom servers can use custom protocols with variable refresh rate,
                           ; precision, batch packages, sending information about cars nearby more
                           ; frequently, etc.: actual description of those packages is given here
+
+; Since 0.2.8:
+CAMBER_TOE_STATE=2 ;value to sync offsets as well (helps with wheels positioning for adjustable Cosmic suspensions)
 ```
 
 ### Custom physics
@@ -156,6 +169,16 @@ FRICTION = 0.25                  ; Contact friction
 INTENSITY = 1                    ; Collision intensity (affects damage, audio and visual effects)
 MAX_DEPTH = 0.2                  ; If set and collision depth is above that parameter, collision becomes hard: might 
                                  ; help with performance
+```
+### Physics Experiments
+```ini
+[PHYSICS_EXPERIMENTS]
+;Since 2.7:
+ALT_COLLISIONS_HANDLING=1
+ALT_COLLISIONS_PROCESSING=1
+;Since 2.8
+AWAKE_IN_PITS=1 ; Can be 1 or 2, mirrors offline physics experiment.
+
 ```
 
 ### Files verification
