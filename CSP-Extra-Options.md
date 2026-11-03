@@ -1,3 +1,7 @@
+!!! This is an updated Version of the docs at https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options, I did not write the vast majority of this.
+
+
+
 Update v0.1.69 brings an ability to add extra parameters to servers: a simple INI configuration file hidden in a welcome message. The way it works, message wouldn’t be visible to people with original Assetto Corsa or Assetto Corsa with CSP newer than v0.1.69.
 
 # Available options
