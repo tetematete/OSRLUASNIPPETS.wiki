@@ -160,7 +160,8 @@ Some basic physics tweaks that don’t require any custom physics stuff.
 REAL_MASS = 1                    ; Set to 1 to set real mass for rigid bodies of remote cars, helps with collisions
                                  ; not working as expected (acts like multiplier for actual mass, could be above 1
                                  ; to get collisions extra bouncy or below 1 to get collisions extra soft)
-EXTRAPOLATE_STATE = 1            ; Experimental option making all cars move smoother, not recommended to use
+EXTRAPOLATE_STATE = 0
+;Causing issues and should be disabled, forced off above 3.0.
 
 ; Available since CSP 0.2.5
 DISABLE_SURFACE_SNAPPING = 0,3,9 ; Comma separated list of pitbox indices (starting with 0)
