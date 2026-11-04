@@ -67,6 +67,14 @@ AFK_AUTOKICK = 5, OPTION             ; Time in minutes
                                      ; INPUT: Monitors car inputs and mouse movements
 ;Since 0.2.7:
 SLIPSTREAM_SPEED_FACTOR=0.5 ;session tweak altering slipstream distance (default value is 0.5);
+SLIPSTREAM_GAIN_MULT=1 ; Change the the slipstream curve
+
+; Available Since 0.3.0
+ALLOW_AI = 1 ;Net aware AI tweak
+NO_BACK_TO_PITS_SESSIONS=Q, R ;parameter to forbid teleporting to pits in qualify and race sessions only (P for practice)
+DISALLOW_DEV_BUILDS=1 ;parameter blocking WIP builds, just in case;
+ALLOW_PITS_JUMP=1 ;to allow jumping in pits by holding Ctrl and clicking on car preview
+FORCE_NEW_PARTICLES=1 ;parameter
 ```
 
 ### Pit speed limiter settings
@@ -112,6 +120,8 @@ JUMP_PAUSE_COLLISIONS_FOR = 5   ; For how long to disable collisions in seconds 
 ; Since 2.7
 RESET_RECONNECTED_LAPTIMES=1  ;forces CSP to clear out lap times of newly connected drivers if their names differ
 RESET_DISCONNECTED_NAMES=1 ;forces CSP to clear out names of disconnected drivers on join
+; Since 0.3.0
+LOWER_SEND_RATE_FOR_STATIONARY_CARS = 1 ;lowering packets rate for stationary cars (experimental)
 ```
 
 ### Emergency reset
@@ -142,6 +152,8 @@ CUSTOM_UPDATE_FORMAT = …  ; Custom servers can use custom protocols with varia
 
 ; Since 0.2.8:
 CAMBER_TOE_STATE=2 ;value to sync offsets as well (helps with wheels positioning for adjustable Cosmic suspensions)
+; Available Since 0.3.0:
+VR=1 ;to sync the state of drivers using VR (requires AssettoServer);
 ```
 
 ### Custom physics
@@ -169,6 +181,11 @@ FRICTION = 0.25                  ; Contact friction
 INTENSITY = 1                    ; Collision intensity (affects damage, audio and visual effects)
 MAX_DEPTH = 0.2                  ; If set and collision depth is above that parameter, collision becomes hard: might 
                                  ; help with performance
+;Available Since 0.3.0
+SMOOTHING_FACTOR=100 ;to make movement of remote cars more snappy and less smoothed (lower value for smoother movement, default value is 250)
+NEW_MOTION_PREDICTION=1 ;parameter replacing physics extrapolation of remote cars with something a bit more advanced 
+                        ;(new motion is applied automatically in altonline sessions, unless they opt out), custom motion shouldn’t misbehave for distant cars
+RAW_TIMESTAMPS=1 ;for servers with uneven packet rate;
 ```
 ### Physics Experiments
 ```ini
@@ -178,6 +195,10 @@ ALT_COLLISIONS_HANDLING=1
 ALT_COLLISIONS_PROCESSING=1
 ;Since 2.8
 AWAKE_IN_PITS=1 ; Can be 1 or 2, mirrors offline physics experiment.
+; Available Since 0.3.0
+EQUALIZE_PITS_CHECK=1 ;to equalize thresholds of AC checking if car is in pits or not (experimental);
+ISOLATE_CARS=1        ;for the new collisions
+WHEEL_CAR_CONTACTS=1  ;for the new collisions
 
 ```
 
