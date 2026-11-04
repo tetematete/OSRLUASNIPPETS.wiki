@@ -70,7 +70,6 @@ SLIPSTREAM_SPEED_FACTOR=0.5 ;session tweak altering slipstream distance (default
 SLIPSTREAM_GAIN_MULT=1 ; Change the the slipstream curve
 
 ; Available Since 0.3.0
-ALLOW_AI = 1 ;Net aware AI tweak
 NO_BACK_TO_PITS_SESSIONS=Q, R ;parameter to forbid teleporting to pits in qualify and race sessions only (P for practice)
 DISALLOW_DEV_BUILDS=1 ;parameter blocking WIP builds, just in case;
 ALLOW_PITS_JUMP=1 ;to allow jumping in pits by holding Ctrl and clicking on car preview
@@ -120,8 +119,10 @@ JUMP_PAUSE_COLLISIONS_FOR = 5   ; For how long to disable collisions in seconds 
 ; Since 2.7
 RESET_RECONNECTED_LAPTIMES=1  ;forces CSP to clear out lap times of newly connected drivers if their names differ
 RESET_DISCONNECTED_NAMES=1 ;forces CSP to clear out names of disconnected drivers on join
+
 ; Since 0.3.0
 LOWER_SEND_RATE_FOR_STATIONARY_CARS = 1 ;lowering packets rate for stationary cars (experimental)
+ALLOW_AI = 1 ;Net aware AI tweak
 ```
 
 ### Emergency reset
