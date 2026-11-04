@@ -165,6 +165,11 @@ EXTRAPOLATE_STATE = 1            ; Experimental option making all cars move smoo
 ; Available since CSP 0.2.5
 DISABLE_SURFACE_SNAPPING = 0,3,9 ; Comma separated list of pitbox indices (starting with 0)
                                  ; Disable the auto-snap of a vehicle to the ground. Useful for planes.
+;Available Since 0.3.0
+SMOOTHING_FACTOR=100 ;to make movement of remote cars more snappy and less smoothed (lower value for smoother movement, default value is 250)
+NEW_MOTION_PREDICTION=1 ;parameter replacing physics extrapolation of remote cars with something a bit more advanced 
+                        ;(new motion is applied automatically in altonline sessions, unless they opt out), custom motion shouldn’t misbehave for distant cars
+RAW_TIMESTAMPS=1 ;for servers with uneven packet rate;
 
 ; Available since 0.1.77, servers now can completely redefine collision parameters. All the values are 
 ; optional:
@@ -176,11 +181,7 @@ FRICTION = 0.25                  ; Contact friction
 INTENSITY = 1                    ; Collision intensity (affects damage, audio and visual effects)
 MAX_DEPTH = 0.2                  ; If set and collision depth is above that parameter, collision becomes hard: might 
                                  ; help with performance
-;Available Since 0.3.0
-SMOOTHING_FACTOR=100 ;to make movement of remote cars more snappy and less smoothed (lower value for smoother movement, default value is 250)
-NEW_MOTION_PREDICTION=1 ;parameter replacing physics extrapolation of remote cars with something a bit more advanced 
-                        ;(new motion is applied automatically in altonline sessions, unless they opt out), custom motion shouldn’t misbehave for distant cars
-RAW_TIMESTAMPS=1 ;for servers with uneven packet rate;
+
 ```
 ### Physics Experiments
 ```ini
