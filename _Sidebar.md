@@ -31,6 +31,7 @@
 - [AC Damage/Pit Time Testing](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Damage-Testing)
 - [Cheesy Lua Archive](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Cheesy%E2%80%90Lua-Archive-by-Ereebay)
 - [CM Lobby Server Tutorial](https://github.com/tetematete/OSRLUASNIPPETS/wiki/CM-Lobby-Server-Tutorial)
+- [CSP Extra Options](https://github.com/tetematete/OSRLUASNIPPETS/wiki/CSP-Extra-Options)
 ## Apps
 - [ModThatClosesAssettoCorsaWhenItOpens](https://www.overtake.gg/downloads/modthatclosesassettocorsawhenitopens.85664/)
 - [Better Pit Menu](https://www.overtake.gg/downloads/better-pit-menu.85666/)
