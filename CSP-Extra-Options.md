@@ -116,13 +116,7 @@ JUMP_LIMIT = 0.3                ; Jump threshold in meters, fix is applied if re
                                 ; move further than that
 JUMP_PAUSE_COLLISIONS_FOR = 5   ; For how long to disable collisions in seconds (default is 5)
 
-; Since 2.7
-RESET_RECONNECTED_LAPTIMES=1  ;forces CSP to clear out lap times of newly connected drivers if their names differ
-RESET_DISCONNECTED_NAMES=1 ;forces CSP to clear out names of disconnected drivers on join
 
-; Since 0.3.0
-LOWER_SEND_RATE_FOR_STATIONARY_CARS = 1 ;lowering packets rate for stationary cars (experimental)
-ALLOW_AI = 1 ;Net aware AI tweak
 ```
 
 ### Emergency reset
@@ -253,6 +247,13 @@ SPECTATORS_AMOUNT = 1           ; Adjust amount of spectators on track; from 0 t
 MIN_TIME_BETWEEN_COLLISIONS = 5 ; Available since 0.2.0 for use with server side plugins, does NOT effect player physics
                                 ; Time in seconds between when batched collision information is sent to the server.
                                 ; Minimum value 0.05, recommended value between 1 and 5
+; Since 2.7
+RESET_RECONNECTED_LAPTIMES=1  ;forces CSP to clear out lap times of newly connected drivers if their names differ
+RESET_DISCONNECTED_NAMES=1 ;forces CSP to clear out names of disconnected drivers on join
+
+; Since 0.3.0
+LOWER_SEND_RATE_FOR_STATIONARY_CARS = 1 ;lowering packets rate for stationary cars (experimental)
+ALLOW_AI = 1 ;Net aware AI tweak
 ```
 ```ini
 [SPECIAL_CARS]
