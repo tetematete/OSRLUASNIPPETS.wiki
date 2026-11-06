@@ -11,8 +11,8 @@ It's a great way for server/league admins to compile all their servers in one pl
 - First you need a .json list of the servers you want to add, formatted like so:
 ```json
 [
-  {"ip": "[SERVER IP]", "cport":[SERVER HTTP PORT], "name": [PLACEHOLDER NAME]},
-  {"ip": "[SERVER2 IP]", "cport":[SERVER2 HTTP PORT], "name": [PLACEHOLDER NAME2]}
+  {"ip": "SERVER IP", "cport":SERVER HTTP PORT, "name": "PLACEHOLDER NAME"},
+  {"ip": "SERVER2 IP", "cport":SERVER2 HTTP PORT, "name": "PLACEHOLDER NAME2"}
 ]
 ```  
 - Whatever you put as the name will show up when the server is offline. If the server is online and CM integrated, the name and other info will be requested through the provided address.
