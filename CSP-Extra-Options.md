@@ -74,6 +74,9 @@ NO_BACK_TO_PITS_SESSIONS=Q, R ;parameter to forbid teleporting to pits in qualif
 DISALLOW_DEV_BUILDS=1 ;parameter blocking WIP builds, just in case;
 ALLOW_PITS_JUMP=1 ;to allow jumping in pits by holding Ctrl and clicking on car preview
 FORCE_NEW_PARTICLES=1 ;parameter
+
+CHANGE_TYRES_PER_AXIS=1 ;Not sure if this is offline only, it might just need the new per car flag. Allows tyres to be changed separately front/rear
+BACK_TO_PITS_PRESERVES_DAMAGE=1 ;stopping cars from having their damage reset on teleporting to pits
 ```
 
 ### Pit speed limiter settings
