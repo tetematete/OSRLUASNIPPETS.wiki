@@ -5,6 +5,6 @@ This one pretty much just came to me in a dream. relatively untested, allegedly 
 
 If user at or above patch level 3978, runs at physics rate instead of graphics rate.
 ```ini
-[SCRIPT_...]
+[SCRIPT_0_EVILAGA]
 SCRIPT = "https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/evilAGA.lua"
 ```
