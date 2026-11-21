@@ -1,6 +1,7 @@
 # Pit Entry Indicator 
 Does what it says on the tin really, scans the pit spline to find the pit entry. Requires MINIMUM csp version `4053` (0.3.0-preview520)
 
+Useful for when tracks have poorly marked pit entries, especially if you happen to have Real Penalty/ACSM/CSP Speeding Penalties enabled.
 ```ini
 [SCRIPT_0_PITINDICATOR]
 SCRIPT="https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/pitIndicator.lua"
