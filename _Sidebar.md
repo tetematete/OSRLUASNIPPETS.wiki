@@ -38,3 +38,4 @@
 - [ModThatClosesAssettoCorsaWhenItOpens](https://www.overtake.gg/downloads/modthatclosesassettocorsawhenitopens.85664/)
 - [Better Pit Menu](https://www.overtake.gg/downloads/better-pit-menu.85666/)
 - [teteDRS](https://www.overtake.gg/downloads/tetedrs.86207/)
+- [Pit Start Indicator App Edition](https://www.overtake.gg/downloads/pit-start-indicator.89079/)
