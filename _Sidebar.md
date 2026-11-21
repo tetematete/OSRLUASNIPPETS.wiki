@@ -18,6 +18,7 @@
 - [Evil AGA](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Evil-Advanced-Gamepad-Assist)
 - [Make My BOP](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Make-My-BOP)
 - [Force CSP Version](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Force-CSP-Version)
+- [Pit Entry Indicator](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Pit-Entry-Indicator)
 
 ### Specialized/Misc
 - [Attack Mode](https://github.com/tetematete/OSRLUASNIPPETS/wiki/Attack-Mode)
