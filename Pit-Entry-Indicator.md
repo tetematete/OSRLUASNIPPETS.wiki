@@ -1,0 +1,9 @@
+# Pit Entry Indicator 
+Does what it says on the tin really, scans the pit spline to find the pit entry. Requires MINIMUM csp version `4053` (0.3.0-preview520)
+
+```
+[SCRIPT_0_PITINDICATOR]
+SCRIPT="https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/pitIndicator.lua"
+```
+
+<img width="878" height="537" alt="image" src="https://github.com/user-attachments/assets/6cbf5a81-432e-4f55-ba15-25878fcb025c" />
