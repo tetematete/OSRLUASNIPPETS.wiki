@@ -4,6 +4,7 @@ If a penalty is enabled (not 0,0), then lock user to above/below assist level 1,
 
 Helpful for leagues that want to support less skilled drivers while retaining the fairness of competition
 ```ini
+
 [SCRIPT_...] 
 SCRIPT = "https://raw.githubusercontent.com/tetematete/OSRLUASNIPPETS/refs/heads/main/Server%20Scripts/assistPenalties.lua"
 
